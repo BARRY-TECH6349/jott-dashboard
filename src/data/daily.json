@@ -1,0 +1,55 @@
+{
+  "date": "2025-11-17",
+  "globalComment": "RAS sauf écart de stock sur MAG45 (écart quantités BC vs Copilot).",
+  "items": [
+    {
+      "id": "factures_ecom",
+      "label": "Factures e-Commerce générées",
+      "status": "ok",
+      "zone": "E-Commerce"
+    },
+    {
+      "id": "avoirs_ecom",
+      "label": "Avoirs e-Commerce générés",
+      "status": "ok",
+      "zone": "E-Commerce"
+    },
+    {
+      "id": "nextail",
+      "label": "Commandes de réassort Nextail",
+      "status": "en cours de vérification",
+      "zone": "Nextail"
+    },
+    {
+      "id": "fastmag_fr",
+      "label": "Fastmag — Comptabilité FR",
+      "status": "ok",
+      "zone": "Fastmag"
+    },
+    {
+      "id": "fastmag_sw",
+      "label": "Fastmag — Comptabilité SW",
+      "status": "ok",
+      "zone": "Fastmag"
+    },
+    {
+      "id": "fastmag_tdp",
+      "label": "Fastmag — Comptabilité TDP",
+      "status": "ok",
+      "zone": "Fastmag"
+    },
+    {
+      "id": "affilies",
+      "label": "Ventes Affiliés (Ticket Fastmag + EDI)",
+      "status": "traitement en cours",
+      "zone": "Affiliés"
+    },
+    {
+      "id": "stocks",
+      "label": "Stock BC vs Copilot",
+      "status": "ko",
+      "zone": "Stocks",
+      "detail": "Écart détecté sur MAG45"
+    }
+  ]
+}

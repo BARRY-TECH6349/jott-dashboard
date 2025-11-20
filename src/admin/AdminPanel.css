@@ -1,0 +1,237 @@
+/* Conteneur global */
+.admin-page {
+  min-height: 100vh;
+  padding: 30px 40px;
+  background: #0d0f12;
+  color: #f9fafb;
+}
+
+/* Bouton retour */
+.back-button {
+  background: transparent;
+  border: 1px solid #4b5563;
+  color: #e5e7eb;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  margin-bottom: 18px;
+  transition: 0.2s ease;
+}
+
+.back-button:hover {
+  background: #1f2933;
+}
+
+/* Carte principale admin */
+.admin-panel-card {
+  max-width: 1200px;
+  margin: 0 auto;
+  background: #181b20;
+  border-radius: 20px;
+  padding: 22px 24px 26px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.7);
+}
+
+/* Titre + sous-titre */
+.admin-panel-card h1 {
+  margin: 0;
+  font-size: 1.8rem;
+}
+
+.admin-subtitle {
+  margin-top: 6px;
+  margin-bottom: 18px;
+  color: #9ca3af;
+  font-size: 0.95rem;
+}
+
+/* Toolbar (bouton ajouter + légende) */
+.admin-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+/* Bouton ajouter un flux */
+.admin-add {
+  background: #2563eb;
+  border: none;
+  color: #f9fafb;
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(37, 99, 235, 0.4);
+  transition: transform 0.15s ease, box-shadow 0.15s ease,
+    background 0.15s ease;
+}
+
+.admin-add:hover {
+  transform: translateY(-1px);
+  background: #1d4ed8;
+  box-shadow: 0 12px 30px rgba(37, 99, 235, 0.55);
+}
+
+/* Légende droite éventuelle (facultatif) */
+.admin-hint {
+  font-size: 0.8rem;
+  color: #9ca3af;
+}
+
+/* Zone des lignes (tableau responsive) */
+.admin-rows {
+  margin-top: 8px;
+  border-radius: 14px;
+  background: #0f172a;
+  padding: 10px 12px;
+  max-height: 420px;
+  overflow-y: auto;
+}
+
+/* Scroll fin et discret */
+.admin-rows::-webkit-scrollbar {
+  width: 6px;
+}
+.admin-rows::-webkit-scrollbar-track {
+  background: transparent;
+}
+.admin-rows::-webkit-scrollbar-thumb {
+  background: #374151;
+  border-radius: 999px;
+}
+
+/* Une ligne de flux */
+.admin-row {
+  display: grid;
+  grid-template-columns: minmax(230px, 3fr) minmax(130px, 1.2fr) minmax(
+      220px,
+      3fr
+    ) 110px;
+  gap: 8px;
+  align-items: center;
+  padding: 8px 8px;
+  border-radius: 10px;
+  background: rgba(15, 23, 42, 0.92);
+  border: 1px solid transparent;
+  margin-bottom: 6px;
+  transition: border 0.15s ease, background 0.15s ease, transform 0.1s ease;
+}
+
+.admin-row:hover {
+  border-color: #1f2937;
+  background: rgba(15, 23, 42, 0.99);
+  transform: translateY(-1px);
+}
+
+/* Select du flux */
+.admin-select {
+  width: 100%;
+  padding: 6px 10px;
+  border-radius: 8px;
+  border: 1px solid #374151;
+  background: #020617;
+  color: #e5e7eb;
+  font-size: 0.9rem;
+}
+
+/* Select du statut */
+.admin-status-select {
+  width: 100%;
+  padding: 6px 10px;
+  border-radius: 8px;
+  border: 1px solid #374151;
+  background: #020617;
+  color: #e5e7eb;
+  font-size: 0.9rem;
+}
+
+/* Input de détail */
+.admin-detail-input {
+  width: 100%;
+  padding: 6px 10px;
+  border-radius: 8px;
+  border: 1px solid #374151;
+  background: #020617;
+  color: #e5e7eb;
+  font-size: 0.9rem;
+}
+
+/* Bouton supprimer */
+.admin-delete {
+  background: #b91c1c;
+  border: none;
+  color: #fee2e2;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  box-shadow: 0 8px 20px rgba(185, 28, 28, 0.5);
+  transition: background 0.15s ease, transform 0.1s ease,
+    box-shadow 0.15s ease;
+}
+
+.admin-delete:hover {
+  background: #991b1b;
+  transform: translateY(-1px);
+  box-shadow: 0 12px 30px rgba(185, 28, 28, 0.7);
+}
+
+/* Bouton Enregistrer */
+.admin-save {
+  margin-top: 16px;
+  width: 100%;
+  background: #16a34a;
+  border: none;
+  color: #f9fafb;
+  padding: 10px 16px;
+  border-radius: 999px;
+  font-size: 0.95rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+  box-shadow: 0 12px 35px rgba(22, 163, 74, 0.6);
+  transition: background 0.15s ease, transform 0.1s ease,
+    box-shadow 0.15s ease;
+}
+
+.admin-save:hover {
+  background: #15803d;
+  transform: translateY(-1px);
+  box-shadow: 0 16px 45px rgba(22, 163, 74, 0.8);
+}
+
+/* Toast "enregistré !" */
+.saved-toast {
+  margin-top: 8px;
+  text-align: center;
+  font-size: 0.85rem;
+  color: #4ade80;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .admin-row {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-panel-card {
+    padding: 18px 16px 22px;
+  }
+
+  .admin-rows {
+    max-height: none;
+  }
+}
